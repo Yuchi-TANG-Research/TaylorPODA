@@ -1,0 +1,19 @@
+﻿# Python virtual environments
+.venv/
+.venv39/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# PyCharm
+.idea/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Generated outputs: keep directory only
+/output/*
+!/output/.gitkeep
